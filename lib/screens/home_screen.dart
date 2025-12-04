@@ -5,6 +5,8 @@ import '../widgets/menu_bar.dart' as menu;
 import 'account_screen.dart';
 import 'calendar_screen.dart';
 import 'guide_screen.dart';
+import 'package:flutter_svg/flutter_svg.dart';
+
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});

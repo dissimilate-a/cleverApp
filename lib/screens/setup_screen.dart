@@ -125,8 +125,8 @@ class _SetupScreenState extends State<SetupScreen> {
           children: [
               SizedBox(height: isSmallScreen ? 20 : 38),
               Center(
-                child: Image.asset(
-                  'assets/images/setup1_favicon.png',
+                child: SvgPicture.asset(
+                  'assets/images/Favicon.svg',
                   width: 32,
                   height: 32,
                   errorBuilder: (context, error, stackTrace) {
@@ -198,7 +198,9 @@ class _SetupScreenState extends State<SetupScreen> {
                               : const Color(0xFFA0A0A0),
                         ),
                       ),
-                      const Icon(Icons.calendar_today, size: 20),
+                      SvgPicture.asset(
+                      'assets/images/icon=calendar.svg'
+                    ),
                     ],
                   ),
                 ),
@@ -272,7 +274,7 @@ class _SetupScreenState extends State<SetupScreen> {
               SizedBox(height: isSmallScreen ? 20 : 38),
               Center(
                 child: SvgPicture.asset(
-                  'assets/images/setup_favicon.svg',
+                  'assets/images/Favicon.svg',
                   width: 32,
                   height: 32,
                   placeholderBuilder: (context) => const SizedBox(width: 32, height: 32),
@@ -314,7 +316,14 @@ class _SetupScreenState extends State<SetupScreen> {
                       setState(() => _cycleLength--);
                     }
                   },
-                  icon: const Icon(Icons.remove),
+                  icon: 
+                  SvgPicture.asset(
+                    'assets/images/icon=minus.svg',
+                    colorFilter: const ColorFilter.mode(
+                        Colors.white, 
+                        BlendMode.srcIn,
+                      ),
+                  ),
                   style: IconButton.styleFrom(
                     backgroundColor: const Color(0xFF222222),
                     foregroundColor: Colors.white,
@@ -340,7 +349,14 @@ class _SetupScreenState extends State<SetupScreen> {
                       setState(() => _cycleLength++);
                     }
                   },
-                  icon: const Icon(Icons.add),
+                  icon: 
+                  SvgPicture.asset(
+                    'assets/images/icon=plus.svg',
+                    colorFilter: const ColorFilter.mode(
+                        Colors.white, 
+                        BlendMode.srcIn,
+                      ),
+                  ),
                   style: IconButton.styleFrom(
                     backgroundColor: const Color(0xFF222222),
                     foregroundColor: Colors.white,
@@ -426,7 +442,7 @@ class _SetupScreenState extends State<SetupScreen> {
               SizedBox(height: isSmallScreen ? 20 : 38),
               Center(
                 child: SvgPicture.asset(
-                  'assets/images/setup_favicon.svg',
+                  'assets/images/Favicon.svg',
                   width: 32,
                   height: 32,
                   placeholderBuilder: (context) => const SizedBox(width: 32, height: 32),
@@ -573,7 +589,7 @@ class _SetupScreenState extends State<SetupScreen> {
               SizedBox(height: isSmallScreen ? 20 : 38),
               Center(
                 child: SvgPicture.asset(
-                  'assets/images/setup_favicon.svg',
+                  'assets/images/Favicon.svg',
                   width: 32,
                   height: 32,
                   placeholderBuilder: (context) => const SizedBox(width: 32, height: 32),

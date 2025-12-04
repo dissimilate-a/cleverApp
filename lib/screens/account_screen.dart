@@ -3,6 +3,8 @@ import '../utils/responsive.dart';
 import '../widgets/app_header.dart';
 import '../widgets/menu_bar.dart' as menu;
 import 'home_screen.dart';
+import 'package:flutter_svg/flutter_svg.dart';
+
 
 class AccountScreen extends StatefulWidget {
   const AccountScreen({super.key});
@@ -148,8 +150,8 @@ class _PremiumCard extends StatelessWidget {
       child: Column(
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
-          Image.asset(
-            'assets/images/premium_icon.png',
+          SvgPicture.asset(
+            'assets/images/Favicon.svg',
             width: 32,
             height: 32,
           ),

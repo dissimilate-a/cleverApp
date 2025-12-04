@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
+
 
 class AppMenuBar extends StatelessWidget {
   final String activeTab;
@@ -22,21 +24,30 @@ class AppMenuBar extends StatelessWidget {
         mainAxisAlignment: MainAxisAlignment.center,
         children: [
           _MenuItem(
-            icon: Icons.home,
+            icon: 
+            SvgPicture.asset(
+              'assets/images/icon=heart.svg'
+            ),
             label: 'Home',
             isActive: activeTab == 'home',
             onTap: () => onTabChanged('home'),
           ),
           const SizedBox(width: 64),
           _MenuItem(
-            icon: Icons.calendar_today,
+            icon:
+            SvgPicture.asset(
+              'assets/images/icon=calendar.svg'
+            ),
             label: 'Calendar',
             isActive: activeTab == 'calendar',
             onTap: () => onTabChanged('calendar'),
           ),
           const SizedBox(width: 64),
           _MenuItem(
-            icon: Icons.book,
+            icon:
+            SvgPicture.asset(
+              'assets/images/icon=notebook.svg'
+            ),
             label: 'Guide',
             isActive: activeTab == 'guide',
             onTap: () => onTabChanged('guide'),
@@ -48,7 +59,7 @@ class AppMenuBar extends StatelessWidget {
 }
 
 class _MenuItem extends StatelessWidget {
-  final IconData icon;
+  final Widget icon;
   final String label;
   final bool isActive;
   final VoidCallback onTap;
@@ -67,11 +78,7 @@ class _MenuItem extends StatelessWidget {
       child: Column(
         mainAxisSize: MainAxisSize.min,
         children: [
-          Icon(
-            icon,
-            size: 24,
-            color: isActive ? const Color(0xFF222222) : const Color(0xFF7C7C7C),
-          ),
+          icon,
           const SizedBox(height: 4),
           Text(
             label,

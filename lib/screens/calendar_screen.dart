@@ -5,6 +5,8 @@ import '../widgets/menu_bar.dart' as menu;
 import 'home_screen.dart';
 import 'guide_screen.dart';
 import 'account_screen.dart';
+import 'package:flutter_svg/flutter_svg.dart';
+
 
 class CalendarScreen extends StatefulWidget {
   const CalendarScreen({super.key});
@@ -96,7 +98,10 @@ class _CalendarCard extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               IconButton(
-                icon: const Icon(Icons.chevron_left),
+                icon: 
+                SvgPicture.asset(
+                  'assets/images/icon=chevron-left.svg'
+                ),
                 onPressed: () {},
               ),
               const Text(
@@ -108,7 +113,10 @@ class _CalendarCard extends StatelessWidget {
                 ),
               ),
               IconButton(
-                icon: const Icon(Icons.chevron_right),
+                icon: 
+                SvgPicture.asset(
+                  'assets/images/icon=chevron-right.svg'
+                ),
                 onPressed: () {},
               ),
             ],

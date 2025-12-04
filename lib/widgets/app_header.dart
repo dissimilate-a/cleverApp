@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'logo.dart';
+import 'package:flutter_svg/flutter_svg.dart';
+
 
 class AppHeader extends StatelessWidget {
   final VoidCallback? onProfileTap;
@@ -16,14 +17,16 @@ class AppHeader extends StatelessWidget {
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          const Logo(),
+          SvgPicture.asset(
+            'assets/images/Logo.svg'
+          ),
           if (onProfileTap != null)
             GestureDetector(
               onTap: onProfileTap,
-              child: const Icon(
-                Icons.account_circle,
-                size: 24,
-                color: Color(0xFF222222),
+              child: SvgPicture.asset(
+                'assets/images/icon=circle-user.svg',
+                width: 24,
+                height: 24,
               ),
             ),
         ],

@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../utils/responsive.dart';
 import '../widgets/logo.dart';
 import 'onboarding_screen.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 class IntroScreen extends StatelessWidget {
   const IntroScreen({super.key});
@@ -50,8 +51,10 @@ class IntroScreen extends StatelessWidget {
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  // Logo "Clever" сверху
-                  const Logo(isWhite: true),
+                  SvgPicture.asset(
+                    'assets/images/Logo.svg',
+                    height: 40,
+                  ),
                   SizedBox(height: Responsive.getResponsiveValue(context, mobile: 20, tablet: 40)),
                   Text(
                     'The smart way to understand her cycle, moods,\nand energy — so you can connect deeper every day.',
@@ -61,6 +64,7 @@ class IntroScreen extends StatelessWidget {
                         mobile: 16,
                         tablet: 18,
                       ),
+                      fontFamily: 'FamiljenGrotesk',
                       height: 1.25,
                       color: Colors.white,
                     ),

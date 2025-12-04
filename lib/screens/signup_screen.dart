@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import '../utils/responsive.dart';
 import 'setup_screen.dart';
 import 'login_screen.dart';
+import 'package:flutter_svg/flutter_svg.dart';
+
 
 class SignupScreen extends StatelessWidget {
   const SignupScreen({super.key});
@@ -27,8 +29,8 @@ class SignupScreen extends StatelessWidget {
               children: [
                 SizedBox(height: isSmallScreen ? 20 : 38),
                 Center(
-                  child: Image.asset(
-                    'assets/images/signup_favicon.png',
+                  child: SvgPicture.asset(
+                    'assets/images/Favicon.svg',
                     width: 32,
                     height: 32,
                     errorBuilder: (context, error, stackTrace) {
@@ -75,13 +77,14 @@ class SignupScreen extends StatelessWidget {
                   child: Row(
                     mainAxisAlignment: MainAxisAlignment.center,
                     children: [
-                      Image.asset(
-                        'assets/images/apple_icon.png',
+                      SvgPicture.asset(
+                        'assets/images/icon=Apple.svg',
                         width: 20,
                         height: 20,
-                        errorBuilder: (context, error, stackTrace) {
-                          return const SizedBox(width: 20, height: 20);
-                        },
+                        colorFilter: const ColorFilter.mode(
+                        Colors.white, 
+                        BlendMode.srcIn,
+                      ),
                       ),
                       const SizedBox(width: 8),
                       Text(

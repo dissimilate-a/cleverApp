@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import '../utils/responsive.dart';
 import 'login_screen.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 
 class OnboardingScreen extends StatefulWidget {
   final int pageIndex;
@@ -21,28 +22,28 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
   final List<OnboardingPage> _pages = [
     OnboardingPage(
       imagePath: 'assets/images/onboarding_1.jpg',
-      iconPath: 'assets/images/favicon.png',
+      iconPath: 'assets/images/Favicon.svg',
       title: 'Understanding\nPeriods',
       description:
           'Menstruation is a natural monthly process where the uterine lining sheds. It typically lasts 3-7 days and affects every aspect of a woman\'s physical and emotional well-being.',
     ),
     OnboardingPage(
       imagePath: 'assets/images/onboarding_2.jpg',
-      iconPath: 'assets/images/favicon.png',
+      iconPath: 'assets/images/Favicon.svg',
       title: 'The 4 Cycle\nPhases',
       description:
           'Every cycle has 4 distinct phases: Menstrual (days 1-5), Follicular (days 6-13), Ovulation (days 14-15), and Luteal (days 16-28). Each brings different energy levels and needs.',
     ),
     OnboardingPage(
       imagePath: 'assets/images/onboarding_3.jpg',
-      iconPath: 'assets/images/favicon.png',
+      iconPath: 'assets/images/Favicon.svg',
       title: 'How Phases Affect Mood',
       description:
           'Hormonal fluctuations create predictable patterns. Energy peaks around ovulation, then gradually decreases. PMS symptoms often appear in the luteal phase.',
     ),
     OnboardingPage(
       imagePath: 'assets/images/onboarding_4.jpg',
-      iconPath: 'assets/images/favicon.png',
+      iconPath: 'assets/images/Favicon.svg',
       title: 'Why Tracking\nMatters',
       description:
           'Regular tracking helps predict needs and timing. Cycles can vary month to month, so consistent data creates better insights. Your support becomes more targeted and effective.',
@@ -142,13 +143,12 @@ class _OnboardingScreenState extends State<OnboardingScreen> {
                         left: 0,
                         right: 0,
                         child: Center(
-                          child: Image.asset(
+                          child: SvgPicture.asset(
                             page.iconPath,
                             width: 32,
                             height: 32,
-                            errorBuilder: (context, error, stackTrace) {
-                              return const SizedBox(width: 32, height: 32);
-                            },
+                            placeholderBuilder: (context) =>
+                            const SizedBox(width: 32, height: 32),
                           ),
                         ),
                       ),
